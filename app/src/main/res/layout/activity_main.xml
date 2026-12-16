@@ -1,19 +1,92 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:background="@color/yp_blue"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    android:paddingBottom="@dimen/padding_bottom_12">
 
-    <TextView
-        android:layout_width="wrap_content"
+    <LinearLayout
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        android:layout_marginBottom="@dimen/margin_bottom_24"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/padding_4">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:paddingLeft="@dimen/padding_left_12"
+            android:paddingTop="@dimen/padding_top_10"
+            android:paddingBottom="@dimen/padding_bottom_12"
+            android:text="@string/app_name"
+            android:textColor="@color/yp_white"
+            android:textSize="@dimen/text_size_22" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/main_button_search"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/main_button_layout_height"
+        android:layout_marginHorizontal="@dimen/margin_horizontal_16"
+        android:layout_marginBottom="@dimen/margin_bottom_16"
+        android:layout_weight="@dimen/main_button_layout_weight"
+        android:backgroundTint="@color/yp_white"
+        android:insetTop="@dimen/inset_top_0"
+        android:insetBottom="@dimen/inset_bottom_0"
+        android:text="@string/main_button_search"
+        android:textAllCaps="false"
+        android:textColor="@color/yp_black"
+        android:textSize="@dimen/text_size_22"
+        app:cornerRadius="@dimen/corner_radius_16"
+        app:icon="@drawable/ic_vector_search"
+        app:iconGravity="textStart"
+        app:iconPadding="@dimen/padding_8"
+        app:iconTint="@color/yp_black" />
+
+    <Button
+        android:id="@+id/main_button_library"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/main_button_layout_height"
+        android:layout_marginHorizontal="@dimen/margin_horizontal_16"
+        android:layout_marginBottom="@dimen/margin_bottom_16"
+        android:layout_weight="@dimen/main_button_layout_weight"
+        android:backgroundTint="@color/yp_white"
+        android:insetTop="@dimen/inset_top_0"
+        android:insetBottom="@dimen/inset_bottom_0"
+        android:text="@string/main_button_library"
+        android:textAllCaps="false"
+        android:textColor="@color/yp_black"
+        android:textSize="@dimen/text_size_22"
+        app:cornerRadius="@dimen/corner_radius_16"
+        app:icon="@drawable/ic_vector_library"
+        app:iconGravity="textStart"
+        app:iconPadding="@dimen/padding_8"
+        app:iconTint="@color/yp_black" />
+
+    <Button
+        android:id="@+id/main_button_settings"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/main_button_layout_height"
+        android:layout_marginHorizontal="@dimen/margin_horizontal_16"
+        android:layout_marginBottom="@dimen/margin_bottom_16"
+        android:layout_weight="@dimen/main_button_layout_weight"
+        android:backgroundTint="@color/yp_white"
+        android:insetTop="@dimen/inset_top_0"
+        android:insetBottom="@dimen/inset_bottom_0"
+        android:text="@string/main_button_settings"
+        android:textAllCaps="false"
+        android:textColor="@color/yp_black"
+        android:textSize="@dimen/text_size_22"
+        app:cornerRadius="@dimen/corner_radius_16"
+        app:icon="@drawable/ic_vector_settings"
+        app:iconGravity="textStart"
+        app:iconPadding="@dimen/padding_8"
+        app:iconTint="@color/yp_black" />
+
+</LinearLayout>
