@@ -1,6 +1,5 @@
 package com.practicum.playlistmaker
 
-import android.content.Intent
 import android.os.Bundle
 import android.widget.ImageView
 import androidx.activity.enableEdgeToEdge
@@ -21,8 +20,7 @@ class SettingsActivity : AppCompatActivity() {
 
         val settingsArrowBackButtonView = findViewById<ImageView>(R.id.settings_arrow_back_button)
         settingsArrowBackButtonView.setOnClickListener {
-            val mainIntent = Intent(this, MainActivity::class.java)
-            startActivity(mainIntent)
+            finish()
         }
     }
 }

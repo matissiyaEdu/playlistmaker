@@ -12,24 +12,26 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="24dp"
-        android:padding="4dp"
+        android:layout_marginBottom="@dimen/margin_bottom_24"
         android:gravity="center_vertical"
-        android:orientation="horizontal">
+        android:orientation="horizontal"
+        android:padding="@dimen/padding_4">
 
         <ImageView
             android:id="@+id/settings_arrow_back_button"
-            android:layout_width="48dp"
-            android:layout_height="match_parent"
-            android:scaleType="center"
+            android:layout_width="@dimen/layout_width_48"
+            android:layout_height="@dimen/layout_height_48"
             android:padding="@dimen/padding_16"
+            android:scaleType="center"
             android:src="@drawable/ic_vector_arrow_back" />
 
         <TextView
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
+            android:layout_width="@dimen/layout_width_208"
+            android:layout_height="@dimen/layout_height_48"
             android:gravity="center_vertical"
-            android:padding="@dimen/padding_16"
+            android:paddingTop="@dimen/padding_top_10"
+            android:paddingLeft="@dimen/padding_left_12"
+            android:paddingBottom="@dimen/padding_bottom_12"
             android:text="@string/settings"
             android:textColor="@color/yp_black"
             android:textSize="@dimen/text_size_22" />
@@ -44,7 +46,7 @@
         android:paddingVertical="@dimen/padding_21">
 
         <TextView
-            android:layout_width="0dp"
+            android:layout_width="@dimen/layout_width_0"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:paddingEnd="@dimen/padding_8"
@@ -66,7 +68,7 @@
         android:paddingVertical="@dimen/padding_21">
 
         <TextView
-            android:layout_width="0dp"
+            android:layout_width="@dimen/layout_width_0"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:paddingEnd="@dimen/padding_8"
@@ -75,8 +77,8 @@
             android:textSize="@dimen/text_size_16" />
 
         <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="@dimen/layout_width_24"
+            android:layout_height="@dimen/layout_height_24"
             android:scaleType="center"
             android:src="@drawable/ic_vector_settings_share" />
     </LinearLayout>
@@ -90,7 +92,7 @@
         android:paddingVertical="@dimen/padding_21">
 
         <TextView
-            android:layout_width="0dp"
+            android:layout_width="@dimen/layout_width_0"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:paddingEnd="@dimen/padding_8"
@@ -99,8 +101,8 @@
             android:textSize="@dimen/text_size_16" />
 
         <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="@dimen/layout_width_24"
+            android:layout_height="@dimen/layout_height_24"
             android:scaleType="center"
             android:src="@drawable/ic_vector_settings_support" />
     </LinearLayout>
@@ -114,7 +116,7 @@
         android:paddingVertical="@dimen/padding_21">
 
         <TextView
-            android:layout_width="0dp"
+            android:layout_width="@dimen/layout_width_0"
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:paddingEnd="@dimen/padding_8"
@@ -123,8 +125,8 @@
             android:textSize="@dimen/text_size_16" />
 
         <ImageView
-            android:layout_width="24dp"
-            android:layout_height="24dp"
+            android:layout_width="@dimen/layout_width_24"
+            android:layout_height="@dimen/layout_height_24"
             android:scaleType="center"
             android:src="@drawable/ic_vector_arrow_forward" />
     </LinearLayout>
